@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MedSage local credentials, data, and installer backups
+.env
+.env.*
+!.env.example
+data/
+medsage-backup-*/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
